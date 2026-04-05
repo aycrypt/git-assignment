@@ -1,2 +1,2 @@
-Aya Name
-person B name: aya 2.0
+person A name: Aya
+person B name: Aya 2.0
